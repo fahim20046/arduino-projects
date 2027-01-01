@@ -14,7 +14,7 @@ Counts from 0 to 15 and shows each number in binary on four LEDs, then starts ag
 
 - Arduino Uno
 - 4 LEDs
-- 4 resistors (same value)
+- 4 resistors (220ohm)
 - Breadboard and jumper wires
 
 ### Wiring
